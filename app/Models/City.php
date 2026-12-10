@@ -19,7 +19,7 @@ class City extends Model
 
     public function province(): BelongsTo
     {
-        return $this->belongsTo(province::class);
+return $this->belongsTo(Province::class);
     }
 
     public function districts(): HasMany

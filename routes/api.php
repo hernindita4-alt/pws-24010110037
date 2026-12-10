@@ -2,11 +2,11 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\Api\provinceController;
+use App\Http\Controllers\Api\ProvinceController;
 use App\Http\Controllers\Api\CityController;
 use App\Http\Controllers\Api\DistrictController;
 
-Route::apiResource('provinces', provinceController::class);
+Route::apiResource('provinces', ProvinceController::class);
 
 // City
 Route::get(
